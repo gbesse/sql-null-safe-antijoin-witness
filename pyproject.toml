@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sql-null-safe-antijoin-witness"
+version = "0.1.0a1"
+description = "FR: Comparer NOT IN et NOT EXISTS avec des clés nulles | EN: Compare NOT IN and NOT EXISTS with null keys | ES: Comparar NOT IN y NOT EXISTS con claves nulas"
+requires-python = ">=3.11"
+license = "MIT"
+
+[project.scripts]
+sql-null-safe-antijoin-witness = "sql_null_safe_antijoin_witness.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["sql_null_safe_antijoin_witness*"]
